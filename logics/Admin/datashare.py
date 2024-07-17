@@ -7,7 +7,7 @@ from sqlalchemy.types import String, Integer
 
 from logics.Admin.sorter import *
 
-engine = create_engine("mysql+pymysql://Sujal:9099@127.0.0.1:3306/pc_builder", pool_size=100)
+engine = create_engine("mysql+pymysql://root:root@127.0.0.1:3306/pc-builder", pool_size=100)
 Session = sessionmaker()
 Base = declarative_base()
 
